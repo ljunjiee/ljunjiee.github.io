@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leong Jun Jie</title>
+<meta name="claude:search" content="A personal portfolio website for an economics student, laid out like a newspaper front page crossed with a research note. It shows a stock analysis framework, coursework projects, experience, education and contact details.">
+<meta name="description" content="Leong Jun Jie: Economics student at Singapore Management University. Research, models and projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#ececec);--soft:light-dark(#555,#a8a8a8);--rule:light-dark(#141414,#5a5a5a);--hair:light-dark(#d6d6d6,#333);--red:light-dark(#b0121b,#ff5a5f);--tint:light-dark(#f3f3f1,#1b1b1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;margin:0;font-weight:700}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.fill{display:inline-block;font-size:13px;font-weight:600;color:var(--red);border:1px dashed var(--red);padding:1px 6px;margin-right:6px;vertical-align:1px}
+.todo{color:var(--soft);font-style:italic}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:3px double var(--rule)}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font-size:13px;color:var(--soft);padding:10px 0;border-bottom:1px solid var(--rule)}
+.mast{text-align:center;padding:22px 0 14px}
+.mast h1{font-size:clamp(44px,9vw,96px);letter-spacing:-.02em;font-weight:600}
+.mast p{margin:6px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:clamp(16px,2.2vw,20px);color:var(--soft)}
+nav{display:flex;gap:4px 22px;overflow-x:auto;justify-content:center;padding:10px 0;border-top:1px solid var(--rule);font-size:14px;font-weight:600}
+nav a{text-decoration:none;flex:none;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--red)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="dateline"><span>Singapore</span><span>Economics · Singapore Management University</span><span>Last updated December 2026</span></div>
+    <div class="mast">
+      <h1>Leong Jun Jie</h1>
+      <p>Projects and notes from a first-year economics student who wants to work in sell-side banking</p>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#lead">Framework</a><a href="#coursework">Coursework</a><a href="#cv">Experience</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);padding:28px 0 34px;border-bottom:1px solid var(--rule)}
+.kicker{font-size:13px;font-weight:700;color:var(--red);margin:0 0 8px}
+.lead h2{font-size:clamp(32px,4.6vw,50px)}
+.stand{font-family:Newsreader,Georgia,serif;font-size:clamp(18px,2vw,21px);line-height:1.45;margin:14px 0 16px}
+.byline{font-size:13px;color:var(--soft);border-top:1px solid var(--hair);padding-top:8px}
+.lead ul{padding-left:18px;margin:14px 0}
+.lead li{margin:4px 0}
+.chart{background:var(--tint);border:1px solid var(--hair);padding:14px;align-self:start}
+.chart svg{display:block;width:100%;height:auto}
+.chart figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+@media(max-width:820px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+<section class="lead" id="lead">
+  <div>
+    <p class="kicker">Lead project · Jul 2026 – present</p>
+    <h2>A stock-analysis framework I'm building with Claude Code</h2>
+    <p class="stand">It puts a fixed set of 13 US-listed stocks, across several major industries, through the same checklist every time, so I can track my calls and see where my thinking was wrong. I designed the rules and the process; Claude Code runs them.</p>
+    <p>Each analysis covers:</p>
+    <ul>
+      <li>Company analysis: why a metric is high or low, backed by evidence and peer benchmarks, not just a label</li>
+      <li>Technical analysis: support and resistance from volume and from options data (open interest, max pain, gamma levels), explained stock by stock</li>
+      <li>Macro and company news, mapped to bull, base and bear scenarios with probabilities, plus a catalyst calendar and a check against peers</li>
+      <li>A red-team section that argues against my own call</li>
+      <li>Post-mortems that separate "my thesis was wrong" from "news overrode the thesis"</li>
+    </ul>
+    <p class="byline">Built with Claude Code. Not investment advice.</p>
+  </div>
+  <figure class="chart" style="margin:0">
+    <svg viewBox="0 0 520 360" role="img" aria-label="Illustration of one analysis: a price line with support, resistance and an options level marked, and an earnings date">
+      <g stroke="var(--hair)" stroke-width="1">
+        <line x1="40" y1="40" x2="500" y2="40"/><line x1="40" y1="110" x2="500" y2="110"/><line x1="40" y1="180" x2="500" y2="180"/><line x1="40" y1="250" x2="500" y2="250"/><line x1="40" y1="320" x2="500" y2="320"/>
+      </g>
+      <rect x="40" y="96" width="460" height="22" fill="var(--red)" opacity=".12"/>
+      <line x1="40" y1="107" x2="500" y2="107" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <text x="44" y="90" font-size="13" fill="var(--red)" font-family="Libre Franklin,Arial">Resistance: volume and gamma level</text>
+      <line x1="40" y1="262" x2="500" y2="262" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <text x="44" y="284" font-size="13" fill="var(--ink)" font-family="Libre Franklin,Arial">Support: high-volume zone</text>
+      <line x1="372" y1="30" x2="372" y2="330" stroke="var(--soft)" stroke-width="1"/>
+      <text x="378" y="48" font-size="13" fill="var(--soft)" font-family="Libre Franklin,Arial">Earnings</text>
+      <polyline fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" points="40,232 70,240 98,222 126,236 152,214 180,226 206,190 232,204 258,170 284,182 310,140 336,156 362,124 372,130 392,196 418,180 444,206 470,170 500,160"/>
+      <circle cx="372" cy="130" r="5" fill="var(--red)"/>
+      <text x="270" y="345" font-size="13" fill="var(--soft)" font-family="Libre Franklin,Arial">Thesis vs. outcome logged after the event</text>
+    </svg>
+    <figcaption>Illustration of what one analysis marks on a chart, not real price data.</figcaption>
+  </figure>
+</section>
+
+<style>
+.sec{padding:30px 0 34px;border-bottom:1px solid var(--rule)}
+.sec>h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:6px}
+.sec>.dek{color:var(--soft);margin:0 0 20px;max-width:68ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 34px}
+.story{border-top:1px solid var(--rule);padding:14px 0 18px}
+.story h3{font-size:24px;margin:2px 0 8px}
+.meta{font-size:13px;color:var(--soft);margin:0}
+.story p{margin:8px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:1px 7px;margin-right:6px}
+</style>
+
+
+<section class="sec" id="coursework">
+  <h2>Coursework</h2>
+  <p class="dek">Group projects at SMU, with the parts I wrote.</p>
+  <div class="cols">
+    <article class="story">
+      <p class="meta">COR2100 Economics &amp; Society · Group of 5 · Nov 2026</p>
+      <h3>Why did the US help Japan defend the yen?</h3>
+      <p>A paper on the July 2026 US–Japan coordinated yen intervention: why the US took part, and what it meant for the US, Japan, Singapore and the rest of the world.</p>
+      <p><strong>My part:</strong> the US's first two motives (the Treasury market and the trade agenda), the introduction's case for why US help was unusual, and the section on effects on the rest of the world, including Singapore. I presented the introduction, those two motives and the conclusion.</p>
+    </article>
+    <article class="story">
+      <p class="meta">COR-MGMT1302 Business, Government &amp; Society · Group · Nov 2026</p>
+      <h3>Food waste in Hungary</h3>
+      <p>A study of Hungary's food-waste problem and how government and business are responding.</p>
+      <p><strong>My part:</strong> the recommendations for Hungary, and the presentation on the MOHU waste concession and Act CLI of 2021, including an evaluation of both.</p>
+    </article>
+  </div>
+</section>
+
+
+<style>
+.cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 40px}
+.cv h3{font-size:22px;border-bottom:1px solid var(--rule);padding-bottom:6px;margin:10px 0 4px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin-top:12px}
+.row b{font-weight:700}
+.cv ul{margin:6px 0 0;padding-left:18px}
+.cv li{margin:3px 0}
+.cv p{margin:4px 0}
+</style>
+<section class="sec" id="cv">
+  <h2>Experience &amp; education</h2>
+  <div class="cv">
+    <div>
+      <h3>Experience</h3>
+      <div class="row"><b>OCBC Bank, Bank Teller Intern</b><span class="meta">Sep 2023 – Mar 2024</span></div>
+      <ul>
+        <li>Assisted around 50 walk-in customers a day at the branch front line, directing them to the right service and helping with digital banking, self-service machines, and account and card requests</li>
+        <li>Referred detailed product enquiries to licensed financial advisers</li>
+        <li>Handled teller counter transactions during the Chinese New Year peak period</li>
+        <li>Received a written compliment from a customer for exceptional service</li>
+      </ul>
+      <h3>Leadership</h3>
+      <div class="row"><b>Captain, badminton team</b><span class="meta">Bedok South Secondary School · 2015</span></div>
+      <div class="row"><b>Instructional facilitator, school and ActiveSG sports camps</b><span class="meta">Oct – Nov 2019</span></div>
+      <div class="row"><b>Edusave Award for Achievement, Good Leadership and Service (EAGLES)</b><span class="meta">Ministry of Education · 2020</span></div>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <div class="row"><b>Singapore Management University</b><span class="meta">2026 – 2030 (expected)</span></div>
+      <p>Bachelor of Science (Economics); planned second major in Finance. GPA 3.75/4.00</p>
+      <div class="row"><b>Temasek Polytechnic</b><span class="meta">2021 – 2024</span></div>
+      <p>Diploma in Accountancy &amp; Finance. GPA 3.72/4.00</p>
+      <h3>Certifications &amp; tools</h3>
+      <ul>
+        <li>CFI Financial Modeling &amp; Valuation Analyst (FMVA), Oct 2026</li>
+        <li>CFI Capital Markets &amp; Securities Analyst (CMSA), expected Feb 2027</li>
+        <li>Bloomberg Market Concepts, Bloomberg Finance Fundamentals, Bloomberg ESG (environmental, social and governance), Sep 2026</li>
+        <li>Excel (financial modelling), Bloomberg Terminal (basic), S&amp;P Capital IQ Pro</li>
+        <li>English and Mandarin</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--ink);color:var(--bg);margin-top:0}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 40px;padding-top:34px;padding-bottom:34px}
+footer h2{font-size:clamp(28px,3.6vw,40px)}
+footer p{margin:6px 0}
+footer a{color:var(--bg);text-decoration-color:var(--red)}
+footer small{display:block;margin-top:18px;opacity:.75;font-size:13px}
+@media(max-width:820px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I'm looking for a May–July 2027 internship in investment banking, equity research, markets or asset management in Singapore.</p>
+    </div>
+    <div>
+      <p>Email: <a href="mailto:jj.leong.2026@smu.edu.sg">jj.leong.2026@smu.edu.sg</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/junjieleong">linkedin.com/in/junjieleong</a></p>
+      <p>GitHub: <a href="https://github.com/ljunjiee">github.com/ljunjiee</a></p>
+      <small>Nothing on this site is investment advice.</small>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
