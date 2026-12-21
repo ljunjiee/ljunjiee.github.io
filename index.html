@@ -43,7 +43,7 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
       <p>Projects and notes from a first-year economics student who wants to work in sell-side banking</p>
     </div>
     <nav aria-label="Sections">
-      <a href="#lead">Framework</a><a href="#coursework">Coursework</a><a href="#cv">Experience</a><a href="#contact">Contact</a>
+      <a href="#lead">Framework</a><a href="#research">Research</a><a href="#coursework">Coursework</a><a href="#cv">Experience</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -109,6 +109,31 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 .tag{display:inline-block;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:1px 7px;margin-right:6px}
 </style>
 
+
+<section class="sec" id="research">
+  <h2>Research</h2>
+  <p class="dek">My first two stock pitches, from selection rounds for SMU student investment funds in August 2026. Neither got me in, and both calls went wrong. I've kept them here as a record of where I started.</p>
+  <div class="cols">
+    <article class="story">
+      <p class="meta"><span class="tag">Early work</span>Aug 2026 · Before FMVA</p>
+      <h3>Duolingo (NASDAQ: DUOL)</h3>
+      <p><strong>Call:</strong> Sell, with a target of $88.42, 33% below the $132.83 price on 14 Aug 2026. My argument was that the market was already paying for Duolingo to turn its fast user growth into paying subscribers, which it hadn't yet shown it could do. The target came from a DCF (discounted cash flow valuation), checked against comparable companies and bear, base and bull cases.</p>
+      <p><strong>How it played out:</strong> The call was wrong. DUOL closed at $176.68 on 18 Dec 2026, 33% above where I pitched it.</p>
+      <p><strong>What I'd do differently now:</strong> Build the model the way the FMVA (Financial Modeling &amp; Valuation Analyst) course taught me: an assumptions tab where you choose the bear, base or bull case; a summary and football field at the front; and every calculation stacked in one column so it's easy to audit. Make the slides more professional and focused on the financials.</p>
+      <p><a href="files/duolingo-pitch-aug-2026.pdf">Slides (PDF)</a> · <a href="files/duolingo-model-aug-2026.xlsx">Model (Excel)</a></p>
+    </article>
+    <article class="story">
+      <p class="meta"><span class="tag">Early work</span>Aug 2026 · Reached the social round</p>
+      <h3>JPMorgan Chase (NYSE: JPM)</h3>
+      <p><strong>Call:</strong> A technical-analysis trade: buy at $351.58 on 21 Aug 2026, target $377.79 (+7.45%), stop-loss $340.86 (−3.05%), over eight weeks. The signals were OBV (on-balance volume) against its 20-day average, a stochastic trigger, two bullish candlestick patterns and options positioning around support and resistance.</p>
+      <p><strong>How it played out:</strong> JPM peaked at $362.86 on 4 Sep, never reaching the target, then fell through the stop on 22 Sep: a 3% loss.</p>
+      <p><strong>Why it failed:</strong> The stock stalled inside the $357–366.50 resistance zone I had marked myself, then rolled over. Everything in the pitch came from the chart, so nothing told me whether there was a reason for it to break through. My backtest also rested on only 19 trades over two years, too few to trust its 68% win rate.</p>
+      <p><strong>What I'd do differently now:</strong> Add fundamental analysis to the trade case, so the chart confirms a view rather than being the whole view.</p>
+      <p><a href="files/jpmorgan-pitch-aug-2026.pdf">Slides (PDF)</a></p>
+    </article>
+  </div>
+  <p class="meta">Prices: daily closes and highs/lows from Alpha Vantage.</p>
+</section>
 
 <section class="sec" id="coursework">
   <h2>Coursework</h2>
