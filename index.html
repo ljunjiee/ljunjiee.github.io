@@ -64,16 +64,22 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 <main class="wrap">
 <section class="lead" id="lead">
   <div>
-    <p class="kicker">Lead project · Jul 2026 – present</p>
+    <p class="kicker">Lead project · Aug 2026 – present</p>
     <h2>A stock-analysis framework I'm building with Claude Code</h2>
-    <p class="stand">It puts a fixed set of 13 US-listed stocks, across several major industries, through the same checklist every time, so I can track my calls and see where my thinking was wrong. I designed the rules and the process; Claude Code runs them.</p>
-    <p>Each analysis covers:</p>
+    <p class="stand">It follows 13 US stocks across nine sectors on a paper account. Each run checks which stocks need a fresh look, writes a full analysis for those, and logs any options trade it would make, so every call can be scored later. Claude Code does the research and writing; changes to the rules go through me.</p>
+    <p>Each full analysis covers:</p>
     <ul>
-      <li>Company analysis: why a metric is high or low, backed by evidence and peer benchmarks, not just a label</li>
-      <li>Technical analysis: support and resistance from volume and from options data (open interest, max pain, gamma levels), explained stock by stock</li>
-      <li>Macro and company news, mapped to bull, base and bear scenarios with probabilities, plus a catalyst calendar and a check against peers</li>
-      <li>A red-team section that argues against my own call</li>
-      <li>Post-mortems that separate "my thesis was wrong" from "news overrode the thesis"</li>
+      <li>Company and valuation: every metric compared with peers or its own history, never just called "high" or "low"</li>
+      <li>Technicals from trading volume and options data (open interest, max pain, gamma levels)</li>
+      <li>News mapped to bull, base and bear scenarios, with the odds checked against what options prices imply</li>
+      <li>A red team that argues against the call; each risk must say what would prove it wrong, and by when</li>
+      <li>A trade call: a defined-risk options position with a maximum loss of $2,000 (4% of the notional $50,000)</li>
+    </ul>
+    <p>How it keeps itself honest:</p>
+    <ul>
+      <li>It grades its own forecasts. Of its first 55, it claimed 60% confidence on average but was right 46% of the time, so the rules now stop it claiming better odds than the market implies unless it can name a specific edge.</li>
+      <li>Stocks that tend to move together, like memory, chip-equipment and AI-cloud names, count as one bet with a combined cap.</li>
+      <li>A single bad trade can't change a rule. Proposed fixes wait in a decision log until five similar cases support them.</li>
     </ul>
     <p><a href="https://github.com/ljunjiee/stock-analysis-framework">See the rules, code and every daily write-up on GitHub</a></p>
     <p class="byline">Built with Claude Code. Runs on a paper account: no real money is traded. Not investment advice.</p>
